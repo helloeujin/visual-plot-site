@@ -161,7 +161,7 @@ nav a[aria-current] {
 @media (min-width: 861px) {
   .bar h2 {
     font-size: 18px;
-    font-weight: 500;
+    font-weight: 400;
   }
 }
 section {
@@ -173,8 +173,7 @@ section {
 */
 .hero,
 .top h1,
-.cta,
-.cl h1 {
+.cta {
   font-size: clamp(60px, 8.6vw, 124px);
   font-weight: 400;
   letter-spacing: -0.035em;
@@ -778,109 +777,26 @@ a.r:hover {
   background: var(--accent);
   margin-left: 0.4em;
 }
-/* 문의 */
-form {
-  grid-column: 7/-1;
+/* 문의: 소제목 줄 아래 큰 메일 주소와 소셜 */
+.big {
+  margin-top: clamp(20px, 2.4vw, 34px);
+  font-size: clamp(26px, 6vw, 86px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
 }
-.cl {
+.big a:hover {
+  text-decoration-thickness: 0.05em;
+}
+.pair > div {
   grid-column: span 6;
 }
-.cl p {
-  margin-top: 28px;
+.sub {
+  margin-top: 12px;
   font-size: clamp(19px, 1.75vw, 25px);
   letter-spacing: -0.03em;
-}
-.cl p a {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-.contact {
-  margin-top: clamp(48px, 5.4vw, 78px);
-}
-fieldset {
-  border: 0;
-  margin: 0;
-  padding: 0;
-  min-width: 0;
-}
-.f {
-  border-top: 1px solid var(--ink);
-  padding: 12px 0 24px;
-}
-.f > label,
-.f legend {
-  font-size: 14px;
-  font-weight: 600;
-  padding: 0;
-}
-.f legend {
-  float: left;
-  width: 100%;
-  margin-bottom: 12px;
-}
-.f legend + * {
-  clear: both;
-}
-.f input:not([type="radio"]),
-.f textarea {
-  display: block;
-  width: 100%;
-  border: 0;
-  background: none;
-  font: inherit;
-  font-size: 22px;
-  letter-spacing: -0.03em;
-  padding: 6px 0;
-  color: inherit;
-  border-radius: 0;
-}
-.f textarea {
-  min-height: 110px;
-  resize: vertical;
-}
-.pick {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.pick label {
-  position: relative;
-  cursor: pointer;
-}
-.pick input {
-  position: absolute;
-  opacity: 0;
-  inset: 0;
-}
-.pick span {
-  display: block;
-  border: 1px solid var(--ink);
-  border-radius: 99px;
-  padding: 8px 18px;
-  font-size: 15px;
-  font-weight: 600;
-}
-.pick input:checked + span {
-  background: var(--accent);
-}
-.pick input:focus-visible + span {
-  outline: 3px solid #1d5cff;
-  outline-offset: 2px;
-}
-.send {
-  background: var(--ink);
-  color: #fff;
-  font-weight: 600;
-  font-size: 16px;
-  padding: 14px 28px;
-  border-radius: 99px;
-}
-.send:hover {
-  background: #3a3a3a;
-}
-.note {
-  margin-top: 14px;
-  font-size: 15px;
+  color: var(--grey);
 }
 /* 회색: 보조 정보 */
 .foot p,
@@ -951,8 +867,7 @@ footer {
   .top p,
   .offer h2,
   .offer .d,
-  .cl,
-  form,
+  .pair > div,
   .cards a {
     grid-column: 1/-1;
   }
@@ -970,8 +885,7 @@ footer {
   .top {
     row-gap: 20px;
   }
-  .offer .g,
-  .contact {
+  .offer .g {
     row-gap: 22px;
   }
   .r {

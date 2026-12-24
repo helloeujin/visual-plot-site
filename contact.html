@@ -18,27 +18,18 @@
 <nav aria-label="메뉴"><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
 </header></div>
 <main id="main">
-<div class="wrap g contact"><div class="cl"><h1>Let's<br>talk</h1><p><a href="mailto:hello@visual-plot.com">hello@visual-plot.com</a></p></div>
-<form id="contact"><fieldset class="f"><legend>문의 종류</legend><div class="pick"><label><input type="radio" name="type" value="프로젝트 협업" checked><span>프로젝트 협업</span></label><label><input type="radio" name="type" value="컨설팅"><span>컨설팅</span></label><label><input type="radio" name="type" value="강의·강연"><span>강의·강연</span></label><label><input type="radio" name="type" value="기타"><span>기타</span></label></div></fieldset>
-<div class="f"><label for="name">이름과 소속</label><input id="name" name="name" autocomplete="name" required></div>
-<div class="f"><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-<div class="f"><label for="message">내용</label><textarea id="message" name="message" required></textarea></div>
-<button class="send">메일 앱으로 보내기</button><p class="note" role="status"></p></form></div>
+<div class="wrap"><div class="g top"><h1>Let's talk</h1></div>
+<div class="g half bio"><div><p>프로젝트 협업, 컨설팅, 강의·강연 문의를 기다립니다.</p><p class="grey">메일이나 소셜 메시지로 편하게 연락 주세요.</p></div></div>
+<section><div class="bar"><h2 class="s">메일로 바로 문의하기</h2></div>
+<p class="big"><a href="mailto:hello@visual-plot.com">hello@visual-plot.com</a></p></section>
+<section><div class="bar"><h2 class="s">소셜</h2></div>
+<div class="g pair"><div><p class="big"><a href="https://www.instagram.com/visualplot/">Instagram</a></p><p class="sub">@visualplot</p></div><div><p class="big"><a href="https://www.linkedin.com/company/91466765/">LinkedIn</a></p><p class="sub">VisualPlot</p></div></div></section></div>
 </main>
 <footer>
-
 <div class="wrap g foot">
 <div><b>VisualPlot</b><p>© 2026 <a href="https://www.youjin.info/">신유진</a></p></div>
 <div><b>문의</b><p><a href="mailto:hello@visual-plot.com">hello@visual-plot.com</a></p></div>
 <div><b>소셜</b><p><a href="https://www.instagram.com/visualplot/">Instagram</a></p><p><a href="https://www.linkedin.com/company/91466765/">LinkedIn</a></p></div>
 </div></footer>
-<script>
-// 임시: 방문자의 메일 앱을 엽니다. 폼 서비스를 정하면 이 부분을 바꾸세요.
-document.getElementById('contact').addEventListener('submit',e=>{
-  e.preventDefault();const d=new FormData(e.target),g=k=>d.get(k);
-  location.href='mailto:hello@visual-plot.com?subject='+encodeURIComponent(`[${g('type')}] ${g('name')}`)+'&body='+encodeURIComponent(`${g('message')}\n\n${g('name')}\n${g('email')}`);
-  e.target.querySelector('.note').textContent='메일 앱이 열리지 않으면 hello@visual-plot.com 으로 보내주세요.';
-});
-</script>
 </body>
 </html>

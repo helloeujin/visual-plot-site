@@ -7,4 +7,3 @@
 - 첫 화면 문구: `index.html`의 `<h1 class="hero">`
 - 디자인: `css/style.css`
 - 배포: Cloudflare Pages에 저장소를 연결하고 Build command는 비워 둡니다
-- 할 일: 문의 폼은 아직 방문자의 메일 앱을 엽니다 (`contact.html` 맨 아래)
