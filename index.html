@@ -1,44 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VisualPlot | 데이터 시각화 스튜디오</title>
-<meta name="description" content="VisualPlot은 데이터 시각화 스튜디오입니다. 프로젝트 협업, 컨설팅, 강의를 합니다.">
-<meta property="og:title" content="VisualPlot | 데이터 시각화 스튜디오">
-<meta property="og:description" content="VisualPlot은 데이터 시각화 스튜디오입니다. 프로젝트 협업, 컨설팅, 강의를 합니다.">
-<meta property="og:image" content="https://visual-plot.com/img/butterflies.jpg">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body class="">
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<div class="hdr"><header class="wrap g">
-<a class="logo" href="index.html" aria-label="VisualPlot 홈">VISUAL<br>PLOT</a>
-<nav aria-label="메뉴"><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-</header></div>
-<main id="main">
-<div class="wrap reel"><div class="screen"><video id="reel" src="img/reel.mp4" poster="img/reel.jpg" muted loop autoplay playsinline preload="auto" aria-label="VisualPlot 작업 영상 모음"></video><button class="play" id="play" aria-label="영상 멈추기"></button></div></div>
-<div class="wrap lede"><div class="hd"><h1>VisualPlot은 데이터 시각화 스튜디오입니다. 프로젝트, 컨설팅, 강의를 합니다.</h1><p class="s"><a href="work.html">작업 보기 →</a></p></div>
-<p class="say">복잡한 데이터를 보고,<br>만지고, 이해할 수 있게.</p>
-<div class="g half"><div><p>비주얼 저널리스트 신유진이 운영합니다. 10년 넘게 데이터를 이야기로 만들어왔습니다.</p><p class="s"><a href="about.html">소개 →</a></p></div></div></div>
-<section class="wrap"><div class="bar"><h2 class="s">하는 일</h2><a href="services.html">자세히 보기 →</a></div>
-<div class="svc g"><span class="n">01</span><h3><a href="services.html#project">프로젝트<br>협업</a></h3><p class="sd">보고서 차트, 대시보드, 인터랙티브 스토리를 함께 만듭니다.</p></div>
-<div class="svc g"><span class="n">02</span><h3><a href="services.html#consulting">컨설팅</a></h3><p class="sd">지금 쓰는 시각화를 검토하고 더 나은 방향을 제안합니다.</p></div>
-<div class="svc g"><span class="n">03</span><h3><a href="services.html#teaching">강의·강연</a></h3><p class="sd">특강, 워크숍, 대학 수업을 합니다.</p></div></section>
-<section class="wrap"><div class="bar"><h2 class="s">주요 작업</h2><a href="work.html">작업 16개 모두 보기 →</a></div>
-<div class="g sel"><a class="c8" href="project.html#butterflies"><img src="img/butterflies.jpg" alt=""><p class="cap"><span>008</span><span>The Straits Times</span><span>2024</span></p><h3>사라지는 싱가포르의 나비들</h3><p class="s grey">3D</p></a><a class="c4" href="project.html#lostgames"><img src="img/lostgames.jpg" alt=""><p class="cap"><span>011</span><span>The Straits Times</span><span>2025</span></p><h3>3D로 되살린 싱가포르 전통 놀이</h3><p class="s grey">게임·참여형</p></a><a class="c4" href="project.html#epidemics"><img src="img/epidemics.jpg" alt=""><p class="cap"><span>006</span><span>The Washington Post</span><span>2020</span></p><h3>코로나19 확산을 늦추는 방법</h3><p class="s grey">시뮬레이션</p></a><a class="c8" href="project.html#light"><img src="img/light.jpg" alt=""><p class="cap"><span>016</span><span>The Straits Times</span><span>2026</span></p><h3>싱가포르의 밝은 밤이 잃은 것</h3><p class="s grey">3D</p></a></div></section>
-<section class="wrap"><div class="bar"><h2 class="s">함께한 곳</h2><a href="about.html">이력 →</a></div>
-<p class="who">The Straits Times, The Washington Post, The Wall Street Journal, MIT <span>Harvard, NYU, Columbia, KDI국제정책대학원, 이화여대, 고려대에서 강의</span></p></section>
-</main>
-<footer>
-<a class="cta wrap" href="contact.html">이야기 나눠볼까요?</a>
-<div class="wrap g foot">
-<div><b>VisualPlot</b><p>© 2026 <a href="https://www.youjin.info/">신유진</a></p></div>
-<div><b>문의</b><p><a href="mailto:hello@visual-plot.com">hello@visual-plot.com</a></p></div>
-<div><b>소셜</b><p><a href="https://www.instagram.com/visualplot/">Instagram</a></p><p><a href="https://www.linkedin.com/company/91466765/">LinkedIn</a></p></div>
-</div></footer>
-<script>addEventListener('scroll',()=>document.querySelector('.hdr').classList.toggle('on',scrollY>8),{passive:true})</script>
-<script src="js/reel.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VisualPlot | 데이터 시각화 스튜디오</title>
+    <meta
+      name="description"
+      content="VisualPlot은 데이터 시각화 스튜디오입니다. 프로젝트 협업, 컨설팅, 강의를 합니다."
+    />
+    <meta property="og:title" content="VisualPlot | 데이터 시각화 스튜디오" />
+    <meta
+      property="og:description"
+      content="VisualPlot은 데이터 시각화 스튜디오입니다. 프로젝트 협업, 컨설팅, 강의를 합니다."
+    />
+    <meta
+      property="og:image"
+      content="https://visual-plot.com/img/butterflies.jpg"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <div class="hdr">
+      <header class="wrap g">
+        <a class="logo" href="index.html" aria-label="VisualPlot 홈"
+          >VISUAL<br />PLOT</a
+        >
+        <nav aria-label="메뉴">
+          <a href="work.html">Work</a><a href="services.html">Services</a
+          ><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+      </header>
+    </div>
+    <main id="main">
+      <div class="wrap">
+        <h1 class="hero">Unlocking data with intuitive design</h1>
+      </div>
+      <div class="wrap lede">
+        <div class="g half">
+          <div>
+            <p>
+              비주얼 플롯(VisualPlot)은 데이터 시각화 · 비주얼 스토리텔링
+              스튜디오입니다. 직관적인 디자인과 스토리텔링으로 데이터 속
+              인사이트를 찾아 전해드립니다.
+            </p>
+          </div>
+        </div>
+      </div>
+      <section class="wrap" aria-label="주요 작업">
+        <div class="g sel">
+          <a class="c8" href="project.html#butterflies"
+            ><img src="img/butterflies.jpg" alt="" />
+            <p class="cap">
+              <span>008</span><span>The Straits Times</span><span>2024</span>
+            </p>
+            <h3>사라지는 싱가포르의 나비들</h3>
+            <p class="s grey">3D</p></a
+          ><a class="c4" href="project.html#lostgames"
+            ><img src="img/lostgames.jpg" alt="" />
+            <p class="cap">
+              <span>011</span><span>The Straits Times</span><span>2025</span>
+            </p>
+            <h3>3D로 되살린 싱가포르 전통 놀이</h3>
+            <p class="s grey">게임·참여형</p></a
+          ><a class="c4" href="project.html#epidemics"
+            ><img src="img/epidemics.jpg" alt="" />
+            <p class="cap">
+              <span>006</span><span>The Washington Post</span><span>2020</span>
+            </p>
+            <h3>코로나19 확산을 늦추는 방법</h3>
+            <p class="s grey">시뮬레이션</p></a
+          ><a class="c8" href="project.html#light"
+            ><img src="img/light.jpg" alt="" />
+            <p class="cap">
+              <span>016</span><span>The Straits Times</span><span>2026</span>
+            </p>
+            <h3>싱가포르의 밝은 밤이 잃은 것</h3>
+            <p class="s grey">3D</p></a
+          >
+        </div>
+      </section>
+      <section class="wrap">
+        <div class="bar"><h2 class="s">하는 일</h2></div>
+        <div class="svc g">
+          <span class="n">01</span>
+          <h3>
+            <a href="services.html#project">프로젝트<br />협업</a>
+          </h3>
+          <p class="sd">
+            보고서 차트, 대시보드, 인터랙티브 스토리를 함께 만듭니다.
+          </p>
+        </div>
+        <div class="svc g">
+          <span class="n">02</span>
+          <h3><a href="services.html#consulting">컨설팅</a></h3>
+          <p class="sd">
+            지금 쓰는 시각화를 검토하고 더 나은 방향을 제안합니다.
+          </p>
+        </div>
+        <div class="svc g">
+          <span class="n">03</span>
+          <h3><a href="services.html#teaching">강의·강연</a></h3>
+          <p class="sd">특강, 워크숍, 대학 수업을 합니다.</p>
+        </div>
+      </section>
+      <section class="wrap">
+        <div class="bar"><h2 class="s">함께한 곳</h2></div>
+        <p class="who">
+          The Straits Times, The Washington Post, The Wall Street Journal, MIT
+          <span
+            >Harvard, NYU, Columbia, KDI국제정책대학원, 이화여대, 고려대에서
+            강의</span
+          >
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a class="cta wrap" href="contact.html">Let's talk</a>
+      <div class="wrap g foot">
+        <div>
+          <b>VisualPlot</b>
+          <p>© 2026 <a href="https://www.youjin.info/">신유진</a></p>
+        </div>
+        <div>
+          <b>문의</b>
+          <p>
+            <a href="mailto:hello@visual-plot.com">hello@visual-plot.com</a>
+          </p>
+        </div>
+        <div>
+          <b>소셜</b>
+          <p><a href="https://www.instagram.com/visualplot/">Instagram</a></p>
+          <p>
+            <a href="https://www.linkedin.com/company/91466765/">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
