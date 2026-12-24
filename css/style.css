@@ -377,7 +377,7 @@ section {
   letter-spacing: -0.03em;
 }
 /* 하이라이트가 왼쪽부터 채워짐 (js/hl.js)
-   메인 하는 일 제목: 화면 가운데를 지나면 / About 수상·강연(.keep): 화면에 들어오면, 계속 유지 */
+   메인 소개 문구(.load): 페이지가 열리면 차례로 / About 수상·강연(.keep): 화면에 들어오면, 계속 유지 */
 .hl {
   color: inherit;
   background: linear-gradient(var(--accent), var(--accent)) no-repeat 0 0 / 0% 100%;
