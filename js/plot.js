@@ -5,7 +5,7 @@ const ys=PROJECTS.map(p=>p.year),years=[];for(let y=Math.min(...ys);y<=Math.max(
 const MODES={method:['기법별',['3D','데이터 시각화','시뮬레이션','게임·참여형']],year:['연도별',years],topic:['주제별',['문화','환경','기술','건강','사회']]};
 let mode='method',on=false,hold=false;
 const rest=()=>now.textContent=`사진 하나가 작업 하나`;
-const tiles=PROJECTS.map(p=>{const a=document.createElement('a');a.href='project.html#'+p.id;a.setAttribute('aria-label',`${p.title}, ${p.year}`);a.style.backgroundImage=`url(img/${p.id}-s.jpg)`;
+const tiles=PROJECTS.map(p=>{const a=document.createElement('a');a.href=p.url;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`${p.title}, ${p.year}`);a.style.backgroundImage=`url(img/${p.id}-s.jpg)`;
 a.onmouseenter=a.onfocus=()=>{hold=true;now.textContent=`${p.no}  ${p.title}, ${p.outlet}, ${p.year}`};a.onmouseleave=a.onblur=()=>{hold=false;rest()};plot.append(a);return a});
 const setPlay=v=>{on=v;play.classList.toggle('off',!v);play.setAttribute('aria-label',v?'자동 정렬 멈추기':'자동 정렬 시작')};
 for(const k in MODES){const b=document.createElement('button');b.textContent=MODES[k][0];b.dataset.k=k;b.onclick=()=>{mode=k;setPlay(false);draw();rest()};bar.append(b)}
@@ -14,7 +14,7 @@ function draw(){
 for(const b of bar.children)b.setAttribute('aria-pressed',b.dataset.k===mode);
 plot.querySelectorAll('span,i').forEach(e=>e.remove());
 const W=plot.clientWidth;if(!W)return; // 숨겨져 있을 때
-const cats=MODES[mode][1],g=W<700?3:6,groups=cats.map(c=>PROJECTS.map((p,i)=>i).filter(i=>PROJECTS[i][mode]===c));
+const cats=MODES[mode][1],g=W<700?3:6,groups=cats.map(c=>PROJECTS.map((p,i)=>i).filter(i=>(mode==='method'?PROJECTS[i].method.split(', ')[0]:PROJECTS[i][mode])===c));
 const label=(t,n,x,y)=>{const s=document.createElement('span');s.textContent=t;const b=document.createElement('b');b.textContent=n||'';s.append(b);s.style.left=x+'px';s.style.top=y+'px';plot.append(s)};
 const line=(x,y,w,h)=>{const i=document.createElement('i');Object.assign(i.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});plot.append(i)};
 const put=(i,x,y,s)=>Object.assign(tiles[i].style,{width:s+'px',height:s+'px',transform:`translate(${x}px,${y}px)`});

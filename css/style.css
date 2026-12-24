@@ -505,7 +505,7 @@ section {
   border-top: 1px solid var(--ink);
   margin-top: 44px;
   padding: 10px 0 34px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .filters div {
   display: flex;
@@ -513,7 +513,7 @@ section {
   gap: 2px 18px;
 }
 .filters button {
-  font-weight: 600;
+  font-weight: 400;
   color: var(--grey);
   padding: 8px 0;
 }
@@ -522,10 +522,6 @@ section {
   text-decoration: underline;
   text-underline-offset: 0.35em;
   text-decoration-thickness: 1.5px;
-}
-.filters sup {
-  font-size: 11px;
-  margin-left: 3px;
 }
 .r {
   display: grid;
@@ -540,10 +536,14 @@ section {
   display: none;
 }
 .r.h {
+  font-size: 15px;
   font-weight: 600;
   color: var(--grey);
   border: 0;
   padding: 0 0 8px;
+}
+.r.h > :nth-child(n) {
+  font-weight: 600;
 }
 .r > :nth-child(1) {
   grid-column: span 1;
